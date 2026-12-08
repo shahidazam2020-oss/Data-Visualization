@@ -419,8 +419,8 @@ Please contact the repository owner regarding permissions before redistributing 
 <div align="center">
 
 ## Shahid Azam
-
-**MS Computer Science | Artificial Intelligence**
+**MS Computer Science Student**
+**Specialization in Artificial Intelligence**
 
 Institute of Management Sciences, Peshawar, Pakistan
 
