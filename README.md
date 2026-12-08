@@ -435,7 +435,7 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 ### 🔬 Research Interests
 
 
-📊 Data Analysis • 🔬 Research •
+📊 Data Analysis • 🔬 Research • 🤖 Machine Learning •
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
