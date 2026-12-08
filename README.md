@@ -428,6 +428,7 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 - 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
 - 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
+- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
 
 <br>
 
