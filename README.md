@@ -447,10 +447,6 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 **Transforming Data into Knowledge Through Practical Projects.**
 
-Developed with ❤️ by **Shahid Azam**
-
-[⬆ Back to Top](#-data-visualization--machine-learning)
-
 </div>
 
 ---
