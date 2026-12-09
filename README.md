@@ -437,7 +437,7 @@ Interested in Artificial Intelligence, Machine Learning, Python Development, Res
 
 📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
 
-`Artificial Intelligence` · `Machine Learning`· `Deep Learning` 
+`Artificial Intelligence` · `Machine Learning`· `Deep Learning` · `Healthcare AI`
 <br>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
