@@ -1,490 +1,900 @@
-<a href="https://gitarena.dev/u/shahidazam2020-oss">
-  <img src="https://gitarena.dev/api/badge/shahidazam2020-oss?timeframe=total&theme=light&color=purple" alt="GitArena Stats" width="540" height="210" />
-</a>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:141E30,50:243B55,100:0072FF&height=250&section=header&text=DATA%20VISUALIZATION&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=DATA%20ANALYSIS%20%7C%20PREPROCESSING%20%7C%20MACHINE%20LEARNING&descAlignY=60&descSize=14" width="100%">
+</p>
 
-<a href="https://gitarena.dev/u/shahidazam2020-oss">
-  <img src="https://gitarena.dev/api/badge/shahidazam2020-oss/graph?theme=light&color=purple" alt="GitArena Contributions" width="540" height="175" />
-</a>
-<a href="https://gitarena.dev/u/shahidazam2020-oss">
-  <img src="https://gitarena.dev/api/badge/shahidazam2020-oss/streak?theme=light&color=purple" alt="GitArena Streak" width="400" height="175" />
-</a>
----
+<h1 align="center">📊 Data Visualization & Analytics</h1>
 
-# 📊 DATA VISUALIZATION & MACHINE LEARNING
+<h3 align="center">An Academic and Practical Collection of Data Science Projects</h3>
 
-### Transforming Data into Meaningful Insights
+<p align="center">
+  Explore • Analyze • Visualize • Preprocess • Predict
+</p>
 
-**Exploratory Data Analysis | Data Visualization | Machine Learning | Python Development**
+<p align="center">
+  <img src="https://img.shields.io/badge/Language-Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Domain-Data%20Science-0078D4?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Visualization-Matplotlib%20%7C%20Seaborn-8A2BE2?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Environment-Jupyter%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</p>
 
-<br>
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/Data-Visualization/stargazers">
+    <img src="https://img.shields.io/github/stars/shahidazam2020-oss/Data-Visualization?style=social">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/Data-Visualization/network/members">
+    <img src="https://img.shields.io/github/forks/shahidazam2020-oss/Data-Visualization?style=social">
+  </a>
+  <img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Data-Visualization?style=flat-square&color=blue">
+  <img src="https://img.shields.io/github/repo-size/shahidazam2020-oss/Data-Visualization?style=flat-square&color=success">
+  <img src="https://img.shields.io/github/languages/top/shahidazam2020-oss/Data-Visualization?style=flat-square&color=yellow">
+</p>
 
-![Python](https://img.shields.io/badge/Python-3.x-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-Data%20Analysis-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-Computing-013243?style=for-the-badge&logo=numpy&logoColor=white)
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-ML-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
+<p align="center">
+  <a href="https://github.com/shahidazam2020-oss/Data-Visualization">
+    <img src="https://img.shields.io/badge/GitHub-View%20Repository-181717?style=for-the-badge&logo=github">
+  </a>
+  <a href="https://github.com/shahidazam2020-oss/Data-Visualization/archive/refs/heads/master.zip">
+    <img src="https://img.shields.io/badge/Download-Source%20Code-2EA44F?style=for-the-badge&logo=github">
+  </a>
+</p>
 
-<br>
-
-[📂 Explore Projects](#-project-dashboard) •
-[🛠️ Technologies](#️-technology-stack) •
-[📸 Gallery](#-project-visualization-gallery) •
-[🚀 Installation](#-installation--setup) •
-[👨‍💻 Developer](#-about-the-developer)
-
-<br>
-
-[![GitHub Stars](https://img.shields.io/github/stars/shahidazam2020-oss/Data-Visualization?style=social)](https://github.com/shahidazam2020-oss/Data-Visualization/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/shahidazam2020-oss/Data-Visualization?style=social)](https://github.com/shahidazam2020-oss/Data-Visualization/forks)
-<img src="https://img.shields.io/github/last-commit/shahidazam2020-oss/Machine-Learning-Roadmap?style=flat-square" alt="GitHub Last Commit">
-</div>
-
----
-## 📌 About This Repository
-
-Welcome to my **Data Visualization & Machine Learning Repository**.
-
-**This repository showcases academic and practical projects developed using Python, Jupyter Notebook, and popular data science libraries.**
-
-**It demonstrates practical approaches to data exploration, preprocessing, statistical analysis, visualization, and machine learning.**
-
-### 🎯 Core Focus Areas
-
-| Area | Description |
-|:---|:---|
-| 📊 Data Visualization | Creating meaningful graphical representations |
-| 🔍 Exploratory Data Analysis | Discovering patterns and relationships |
-| 🧹 Data Preprocessing | Cleaning and preparing datasets |
-| 🤖 Machine Learning | Applying predictive modeling techniques |
-| 🏥 Healthcare Analytics | Exploring healthcare-related datasets |
-| 🌍 Environmental Analytics | Analyzing global temperature information |
-| 🛒 Business Analytics | Exploring sales and business performance |
+<p align="center">
+  <a href="#-overview">Overview</a> •
+  <a href="#-projects">Projects</a> •
+  <a href="#-datasets">Datasets</a> •
+  <a href="#-technologies">Technologies</a> •
+  <a href="#-workflow">Workflow</a> •
+  <a href="#-installation">Installation</a>
+</p>
 
 ---
 
-# 📊 PROJECT DASHBOARD
+# 📑 Table of Contents
 
-| # | Project | Domain | Resources |
-|:---:|:---|:---|:---:|
-| 01 | 🌍 Global Temperature Analysis | Environmental Analytics | [Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201%20Final%20Term%20Global%20Temperature.ipynb) |
-| 02 | 🏥 Healthcare Data Analysis | Healthcare Analytics | [Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201%20Final%20Term%20Health%20Care.ipynb) |
-| 03 | 🛒 Superstore Sales Analysis | Business Analytics | [Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201Final%20Term%20Superstore.ipynb) |
-| 04 | 😊 Emotion Detection | Machine Learning | [Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%202%20Final%20Term.%20Emotion_Detection.ipynb) |
-| 05 | ❤️ Heart Attack Risk Prediction | Healthcare AI | [Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Research_Code.ipynb) |
-| 06 | 🧹 Data Preprocessing | Data Engineering | [Documentation](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Data%20preprocessing.docx) |
+- [🌟 Overview](#-overview)
+- [🎯 Project Objectives](#-project-objectives)
+- [✨ Repository Highlights](#-repository-highlights)
+- [📂 Projects](#-projects)
+  - [Global Temperature Analysis](#-1-global-temperature-analysis)
+  - [Healthcare Data Analysis](#️-2-healthcare-data-analysis)
+  - [Superstore Sales Analysis](#-3-superstore-sales-analysis)
+  - [Emotion Detection](#-4-emotion-detection)
+  - [Heart Attack Risk Prediction](#️-5-heart-attack-risk-prediction)
+  - [Data Preprocessing](#-6-data-preprocessing)
+- [📊 Datasets](#-datasets)
+- [📈 Visualization Techniques](#-visualization-techniques)
+- [🛠️ Technologies](#️-technologies)
+- [🔄 Project Workflow](#-project-workflow)
+- [🏗️ Repository Architecture](#️-repository-architecture)
+- [📁 Repository Structure](#-repository-structure)
+- [⚙️ Installation](#️-installation)
+- [🚀 Getting Started](#-getting-started)
+- [🧪 Testing and Exploration](#-testing-and-exploration)
+- [📌 Learning Outcomes](#-learning-outcomes)
+- [⚠️ Project Scope and Limitations](#️-project-scope-and-limitations)
+- [🚀 Future Improvements](#-future-improvements)
+- [🤝 Contributions](#-contributions)
+- [📜 License](#-license)
+- [👨‍💻 About the Developer](#-about-the-developer)
+- [🔗 Connect With Me](#-connect-with-me)
 
 ---
 
-# 🔬 PROJECT DETAILS
+# 🌟 Overview
 
-## 🌍 01. Global Temperature Analysis
+Welcome to the **Data Visualization & Analytics Repository**!
 
-**Domain:** Environmental Data Analytics
+This repository contains a collection of academic assignments and practical projects focused on Data Visualization, Data Analysis, Data Preprocessing, and Machine Learning using Python.
 
-**Exploration of historical global temperature datasets to investigate temperature patterns across geographical regions.**
+It demonstrates how different datasets can be explored, processed, analyzed, and transformed into meaningful visual information.
 
-**Datasets:**
-- GlobalTemperatures.csv
-- GlobalLandTemperaturesByCountry.csv
-- GlobalLandTemperaturesByState.csv
+The repository covers multiple application areas, including:
 
-**Key Areas:**
+- 🌍 Global Temperature Analysis
+- ❤️ Healthcare Data Analysis
+- 🛒 Superstore Sales Analysis
+- 😊 Emotion Detection
+- ❤️‍🩹 Heart Attack Risk Prediction
+- 🧹 Data Preprocessing
+
+Each project provides practical experience with datasets, Jupyter Notebooks, analytical techniques, visualization methods, and machine learning workflows.
+
+## 📌 Repository Information
+
+| Attribute | Description |
+|---|---|
+| Repository Name | Data-Visualization |
+| Developer | Shahid Azam |
+| Programming Language | Python |
+| Main Domain | Data Science |
+| Focus Areas | Data Visualization, Data Analysis, Data Preprocessing, Machine Learning |
+| Development Environment | Jupyter Notebook |
+| Repository Type | Academic & Practical Projects |
+| Main Branch | master |
+
+## 🎯 Project Vision
+
+To develop practical data science skills by exploring different datasets, identifying patterns, creating meaningful visualizations, and applying analytical and machine learning techniques to real-world problems.
+
+---
+
+# 🎯 Project Objectives
+
+- Understand the fundamentals of Data Visualization.
+- Explore different types of datasets.
+- Perform Exploratory Data Analysis (EDA).
+- Clean and preprocess raw datasets.
+- Identify missing values and duplicate records.
+- Analyze numerical and categorical variables.
+- Explore geographical and time-series data.
+- Create meaningful visual representations.
+- Investigate healthcare-related datasets.
+- Explore sales and business performance.
+- Apply machine learning techniques to prediction problems.
+- Understand the complete data science workflow.
+
+---
+
+# ✨ Repository Highlights
+
+| Feature | Description |
+|---|---|
+| 🌍 Temperature Analysis | Explore historical global temperature datasets |
+| ❤️ Healthcare Analytics | Investigate healthcare-related information |
+| 🛒 Sales Analytics | Explore Superstore business performance |
+| 😊 Emotion Detection | Work with emotion-related image data |
+| ❤️‍🩹 Risk Prediction | Explore machine learning for heart attack risk prediction |
+| 🧹 Data Cleaning | Handle missing values, duplicates, and outliers |
+| 📊 Data Visualization | Create charts and graphical representations |
+| 📈 Exploratory Analysis | Identify trends, relationships, and patterns |
+| 🧠 Machine Learning | Apply analytical and predictive techniques |
+| 📓 Jupyter Notebooks | Organize experiments and implementations |
+
+---
+
+# 📂 Projects
+
+## 🌍 1. Global Temperature Analysis
+
+This project explores historical temperature datasets from different geographical locations.
+
+The objective is to understand temperature patterns, geographical variations, and historical changes through data analysis and visualization.
+
+### 📁 Datasets
+
+| Dataset | Description |
+|---|---|
+| `GlobalTemperatures.csv` | Historical global temperature records |
+| `GlobalLandTemperaturesByCountry.csv` | Land temperature information by country |
+| `GlobalLandTemperaturesByState.csv` | Land temperature information by state or province |
+
+### 📊 Analysis Areas
+
 - Historical temperature exploration.
+- Global temperature trends.
 - Country-level temperature analysis.
 - State and province-level analysis.
-- Temperature trends over time.
-- Geographical visualization.
+- Yearly average temperature.
+- Time-series exploration.
+- Geographical temperature comparisons.
 
-📓 [Explore Project Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201%20Final%20Term%20Global%20Temperature.ipynb)
+### 📓 Jupyter Notebook
+
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201%20Final%20Term%20Global%20Temperature.ipynb">
+  <img src="https://img.shields.io/badge/Open-Global%20Temperature%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</a>
+
+### 🎯 Project Goal
+
+To explore historical climate data and understand how temperature information can be analyzed and presented through visualizations.
 
 ---
 
-## 🏥 02. Healthcare Data Analysis
+## ❤️ 2. Healthcare Data Analysis
 
-**Domain:** Healthcare Analytics
+The healthcare project focuses on exploring healthcare-related information and identifying useful patterns through data analysis.
 
-**An analytical project focused on exploring healthcare-related information through statistical analysis and visualization.**
+### 📁 Dataset
 
-**Dataset:** healthcare-2016.csv
+`healthcare-2016.csv`
 
-**Key Areas:**
+### 📊 Analysis Areas
+
 - Dataset exploration.
-- Data cleaning and preparation.
+- Data cleaning.
 - Statistical analysis.
-- Pattern identification.
-- Healthcare data visualization.
+- Healthcare information exploration.
+- Identification of patterns.
+- Graphical representation of healthcare data.
 
-📓 [Explore Project Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201%20Final%20Term%20Health%20Care.ipynb)
+### 📓 Jupyter Notebook
+
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201%20Final%20Term%20Health%20Care.ipynb">
+  <img src="https://img.shields.io/badge/Open-Healthcare%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</a>
+
+### 🎯 Project Goal
+
+To gain practical experience in exploring healthcare datasets and presenting analytical findings through visual representations.
 
 ---
 
-## 🛒 03. Superstore Sales Analysis
+## 🛒 3. Superstore Sales Analysis
 
-**Domain:** Business Intelligence
+The Superstore project explores sales-related information to understand business performance and identify meaningful patterns.
 
-**An exploratory analysis of business and sales information to understand performance and identify meaningful patterns.**
+### 📁 Dataset
 
-**Dataset:** superstore.csv
+`superstore.csv`
 
-**Key Areas:**
-- Sales performance.
+### 📊 Analysis Areas
+
+- Sales analysis.
 - Profit analysis.
-- Product and category analysis.
-- Quantity and discount exploration.
+- Quantity analysis.
+- Discount exploration.
+- Product performance.
+- Category-level comparisons.
 - Business trends.
-- Data visualization.
+- Relationships between variables.
 
-📓 [Explore Project Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201Final%20Term%20Superstore.ipynb)
+### 📓 Jupyter Notebook
 
----
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%201Final%20Term%20Superstore.ipynb">
+  <img src="https://img.shields.io/badge/Open-Superstore%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</a>
 
-## 😊 04. Emotion Detection
+### 🎯 Project Goal
 
-**Domain:** Machine Learning
-
-**An academic project involving emotion-related data and machine learning experimentation.**
-
-**Key Areas:**
-- Data exploration.
-- Data preparation.
-- Emotion category analysis.
-- Machine learning experimentation.
-
-📓 [Explore Project Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%202%20Final%20Term.%20Emotion_Detection.ipynb)
+To understand business data and use visualizations to communicate sales performance, profitability, and business patterns.
 
 ---
 
-## ❤️ 05. Heart Attack Risk Prediction
+## 😊 4. Emotion Detection
 
-**Domain:** Healthcare AI & Predictive Modeling
+This repository also contains an Emotion Detection project using image-related data.
 
-**A machine learning project investigating patterns in heart attack risk-related information.**
+The project demonstrates practical work with emotion-related information through a dedicated Jupyter Notebook and the repository's training and testing folders.
 
-**Project Resources:**
-- Research_Code.ipynb
-- Heart Attack Risk Levels Dataset
+### 📁 Related Files
 
-**Key Areas:**
+- `QNo 2 Final Term. Emotion_Detection.ipynb`
+- `train/`
+- `test/`
+
+### 📊 Project Areas
+
+- Emotion-related image data.
+- Training and testing data organization.
+- Notebook-based experimentation.
+- Image-related data exploration.
+- Emotion detection workflow.
+
+### 📓 Jupyter Notebook
+
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%202%20Final%20Term.%20Emotion_Detection.ipynb">
+  <img src="https://img.shields.io/badge/Open-Emotion%20Detection%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</a>
+
+### 🎯 Project Goal
+
+To explore emotion-related image data and gain practical experience with image-based machine learning workflows.
+
+---
+
+## ❤️‍🩹 5. Heart Attack Risk Prediction
+
+One of the major machine learning projects in this repository focuses on Heart Attack Risk Prediction.
+
+The project investigates how machine learning can be applied to healthcare-related data to identify patterns associated with heart attack risk.
+
+### 📁 Related Files
+
+| File | Description |
+|---|---|
+| `QNo 3 Heart_Attack_Risk_Levels_Dataset Programmed in Python.csv` | Heart attack risk dataset |
+| `QNo 3 Research_Code.ipynb` | Research and implementation notebook |
+| `QNo 3 Data preprocessing.docx` | Data preprocessing documentation |
+
+### 📊 Project Areas
+
 - Data preprocessing.
 - Feature exploration.
-- Machine learning experimentation.
+- Data quality assessment.
+- Machine learning implementation.
 - Model evaluation.
 - Comparative analysis.
+- Healthcare-related prediction.
 
-📓 [Explore Research Notebook](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Research_Code.ipynb)
+### 📓 Research Notebook
 
----
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Research_Code.ipynb">
+  <img src="https://img.shields.io/badge/Open-Heart%20Attack%20Research%20Notebook-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</a>
 
-## 🧹 06. Data Preprocessing
+### 📄 Preprocessing Documentation
 
-**Domain:** Data Preparation & Quality
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Data%20preprocessing.docx">
+  <img src="https://img.shields.io/badge/View-Data%20Preprocessing%20Document-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white">
+</a>
 
-**Documentation covering data preparation concepts and techniques used in analytical workflows.**
+### 🎯 Project Goal
 
-**Key Areas:**
-- Handling missing values.
-- Removing duplicate records.
-- Outlier identification.
-- Data transformation.
-- Feature preparation.
-- Dataset preparation.
-
-📄 [Read Documentation](https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Data%20preprocessing.docx)
+To gain practical experience in preparing healthcare-related datasets and investigating machine learning techniques for risk prediction.
 
 ---
 
-# 📸 PROJECT VISUALIZATION GALLERY
+## 🧹 6. Data Preprocessing
 
-**Explore the visual outputs generated through different analytical projects.**
+Data preprocessing is an important component of the projects in this repository.
 
-> Add your actual notebook screenshots to the `assets/screenshots/` directory using the suggested filenames below.
+It involves preparing raw data for analysis, visualization, and machine learning.
 
-### 🌍 Global Temperature Analysis
+### 📊 Preprocessing Areas
 
-![Global Temperature Analysis](assets/screenshots/global-temperature.png)
+| Technique | Purpose |
+|---|---|
+| Missing Value Handling | Identify and handle incomplete records |
+| Duplicate Removal | Detect repeated records |
+| Outlier Detection | Identify unusual observations |
+| Data Transformation | Prepare data for further analysis |
+| Feature Preparation | Organize variables for modeling |
+| Data Cleaning | Improve dataset quality |
+| Dataset Preparation | Prepare data for visualization and machine learning |
 
-### 🏥 Healthcare Data Analysis
+### 📄 Documentation
 
-![Healthcare Analysis](assets/screenshots/healthcare-analysis.png)
+The repository includes:
 
-### 🛒 Superstore Sales Analysis
+`QNo 3 Data preprocessing.docx`
 
-![Superstore Sales Analysis](assets/screenshots/superstore-analysis.png)
-
-### 😊 Emotion Detection
-
-![Emotion Detection](assets/screenshots/emotion-detection.png)
-
-### ❤️ Heart Attack Risk Prediction
-
-![Heart Attack Risk Prediction](assets/screenshots/heart-attack-prediction.png)
-
----
-
-# 🛠️ TECHNOLOGY STACK
-
-<div align="center">
-
-### Programming Languages
-
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### Data Processing
-
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-
-### Visualization
-
-![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C?style=flat-square)
-![Seaborn](https://img.shields.io/badge/Seaborn-Visualization-4C72B0?style=flat-square)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=flat-square&logo=plotly&logoColor=white)
-
-### Machine Learning
-
-![Scikit Learn](https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-
-### Development Environment
-
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
-
-</div>
+<a href="https://github.com/shahidazam2020-oss/Data-Visualization/blob/master/QNo%203%20Data%20preprocessing.docx">
+  <img src="https://img.shields.io/badge/Read-Preprocessing%20Documentation-2B579A?style=for-the-badge&logo=microsoftword&logoColor=white">
+</a>
 
 ---
 
-# 📂 RECOMMENDED PROJECT STRUCTURE
+# 📊 Datasets
 
-**For better organization and maintainability, the repository can be structured as follows:**
+This repository includes multiple datasets covering different application domains.
+
+## Dataset Directory
+
+| Dataset | Domain | Format |
+|---|---|---|
+| `GlobalTemperatures.csv` | Global Temperature | CSV |
+| `GlobalLandTemperaturesByCountry.csv` | Geographical Temperature | CSV |
+| `GlobalLandTemperaturesByState.csv` | State-Level Temperature | CSV |
+| `healthcare-2016.csv` | Healthcare | CSV |
+| `superstore.csv` | Business and Sales | CSV |
+| `QNo 3 Heart_Attack_Risk_Levels_Dataset Programmed in Python.csv` | Healthcare / Risk Prediction | CSV |
+| `train/` | Emotion Detection | Folder |
+| `test/` | Emotion Detection | Folder |
+
+## Dataset Applications
+
+```mermaid
+flowchart TD
+    A["Data Sources"]
+    B["Temperature Datasets"]
+    C["Healthcare Dataset"]
+    D["Superstore Dataset"]
+    E["Emotion Detection Data"]
+    F["Heart Attack Risk Dataset"]
+    G["Data Exploration"]
+    H["Preprocessing"]
+    I["Visualization"]
+    J["Machine Learning"]
+
+    A --> B
+    A --> C
+    A --> D
+    A --> E
+    A --> F
+
+    B --> G
+    C --> G
+    D --> G
+    E --> G
+    F --> G
+
+    G --> H
+    H --> I
+    H --> J
+```
+
+---
+
+# 📈 Visualization Techniques
+
+The repository's data visualization work covers several graphical techniques.
+
+| Visualization | Purpose |
+|---|---|
+| 📊 Bar Charts | Compare categories |
+| 📈 Line Charts | Explore trends over time |
+| 🔵 Scatter Plots | Examine relationships between variables |
+| 📉 Histograms | Understand numerical distributions |
+| 🥧 Pie Charts | Present proportions |
+| 🌡️ Heatmaps | Explore patterns and correlations |
+| 📦 Box Plots | Examine distributions and potential outliers |
+| 📊 Count Plots | Compare categorical frequencies |
+| 🌍 Geographical Visualizations | Explore location-based information |
+| 📈 Area Charts | Display trends and cumulative patterns |
+
+*These are visualization techniques relevant to the repository's projects; individual notebooks may use different subsets.*
+
+---
+
+# 🛠️ Technologies
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white">
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white">
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white">
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Seaborn-4C72B0?style=for-the-badge">
+  <img src="https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white">
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white">
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white">
+</p>
+
+| Technology | Purpose |
+|---|---|
+| Python | Main programming language |
+| Pandas | Data manipulation and exploration |
+| NumPy | Numerical computation |
+| Matplotlib | Data visualization |
+| Seaborn | Statistical visualization |
+| Plotly | Interactive visualization |
+| Scikit-learn | Machine learning workflows |
+| Jupyter Notebook | Interactive development and experimentation |
+
+*Libraries are documented as technologies used across the repository's projects; not every notebook necessarily uses every library.*
+
+---
+
+# 🔄 Project Workflow
+
+The following diagram illustrates a general workflow connecting the different projects in this repository.
+
+```mermaid
+flowchart TD
+    A["Data Collection"]
+    B["Dataset Loading"]
+    C["Data Exploration"]
+    D["Data Cleaning"]
+    E["Data Preprocessing"]
+    F["Exploratory Data Analysis"]
+    G["Data Visualization"]
+    H["Feature Preparation"]
+    I["Machine Learning"]
+    J["Model Evaluation"]
+    K["Results and Interpretation"]
+
+    A --> B --> C --> D --> E
+    E --> F --> G
+    E --> H --> I --> J --> K
+    G --> K
+```
+
+## Main Workflow Stages
+
+1. **Data Collection:** Identify and load datasets.
+2. **Data Exploration:** Understand dataset structure and variables.
+3. **Data Cleaning:** Identify data quality issues.
+4. **Preprocessing:** Prepare data for further tasks.
+5. **Exploratory Analysis:** Investigate patterns and relationships.
+6. **Visualization:** Present information graphically.
+7. **Modeling:** Apply machine learning where appropriate.
+8. **Evaluation:** Examine model performance.
+9. **Interpretation:** Communicate findings.
+
+---
+
+# 🏗️ Repository Architecture
+
+```mermaid
+flowchart TD
+    A["Data-Visualization Repository"]
+
+    A --> B["Global Temperature Analysis"]
+    A --> C["Healthcare Data Analysis"]
+    A --> D["Superstore Sales Analysis"]
+    A --> E["Emotion Detection"]
+    A --> F["Heart Attack Risk Prediction"]
+    A --> G["Data Preprocessing"]
+
+    B --> H["Temperature CSV Files"]
+    C --> I["Healthcare Dataset"]
+    D --> J["Superstore Dataset"]
+    E --> K["Training and Testing Data"]
+    F --> L["Heart Attack Dataset"]
+    G --> M["Preprocessing Documentation"]
+
+    H --> N["Jupyter Notebooks"]
+    I --> N
+    J --> N
+    K --> N
+    L --> N
+    M --> N
+
+    N --> O["Analysis and Visual Results"]
+```
+
+---
+
+# 📁 Repository Structure
+
+The following structure reflects the files currently listed in the repository.
 
 ```text
 Data-Visualization/
 │
-├── 📂 projects/
-│   ├── 📂 global-temperature/
-│   │   └── analysis.ipynb
-│   │
-│   ├── 📂 healthcare/
-│   │   └── analysis.ipynb
-│   │
-│   ├── 📂 superstore/
-│   │   └── analysis.ipynb
-│   │
-│   ├── 📂 emotion-detection/
-│   │   └── analysis.ipynb
-│   │
-│   └── 📂 heart-attack-prediction/
-│       └── research.ipynb
+├── train/
+├── test/
 │
-├── 📂 datasets/
-│   ├── global-temperature/
-│   ├── healthcare/
-│   ├── superstore/
-│   └── heart-attack/
+├── GlobalLandTemperaturesByCountry.csv
+├── GlobalLandTemperaturesByState.csv
+├── GlobalTemperatures.csv
 │
-├── 📂 assets/
-│   └── 📂 screenshots/
-│       ├── global-temperature.png
-│       ├── healthcare-analysis.png
-│       ├── superstore-analysis.png
-│       ├── emotion-detection.png
-│       └── heart-attack-prediction.png
+├── QNo 1 Final Term Global Temperature.ipynb
+├── QNo 1 Final Term Health Care.ipynb
+├── QNo 1Final Term Superstore.ipynb
 │
-├── 📂 docs/
-│   └── data-preprocessing.docx
+├── QNo 2 Final Term. Emotion_Detection.ipynb
 │
-├── 📄 requirements.txt
-├── 📄 .gitignore
-└── 📄 README.md
+├── QNo 3 Data preprocessing.docx
+├── QNo 3 Heart_Attack_Risk_Levels_Dataset Programmed in Python.csv
+├── QNo 3 Research_Code.ipynb
+│
+├── healthcare-2016.csv
+├── superstore.csv
+│
+└── README.md
 ```
 
-**Note: This is a recommended future organization. Your existing files should be moved into these folders before treating this as the actual repository structure. Update notebook dataset paths and README links after moving files.**
+## File Categories
+
+| Category | Files |
+|---|---|
+| Temperature Data | Three global temperature CSV files |
+| Healthcare | `healthcare-2016.csv` |
+| Sales | `superstore.csv` |
+| Emotion Detection | `train/`, `test/`, emotion notebook |
+| Heart Attack Risk | Dataset CSV, research notebook |
+| Documentation | Data preprocessing DOCX |
+| Project Documentation | README.md |
 
 ---
 
-# 📦 DEPENDENCIES
+# ⚙️ Installation
 
-**The projects use Python and commonly used data science libraries.**
+## Requirements
 
-**Create a `requirements.txt` file in the repository root.**
+Before starting, ensure you have:
 
-**Suggested requirements.txt:**
+- Python 3 installed.
+- Git installed.
+- Jupyter Notebook or JupyterLab.
+- A code editor such as Visual Studio Code (optional).
 
-```text
-numpy
-pandas
-matplotlib
-seaborn
-plotly
-scikit-learn
-jupyter
-notebook
-opencv-python
+## Step 1 — Install Python
+
+Download Python:
+
+https://www.python.org/downloads/
+
+Verify installation:
+
+```bash
+python --version
 ```
 
-**Additional dependencies may be required by individual notebooks.**
-
----
-
-# 🚀 INSTALLATION & SETUP
-
-### 1. Clone Repository
+## Step 2 — Clone the Repository
 
 ```bash
 git clone https://github.com/shahidazam2020-oss/Data-Visualization.git
 ```
 
-### 2. Open Project Directory
+## Step 3 — Navigate to the Project
 
 ```bash
 cd Data-Visualization
 ```
 
-### 3. Create Virtual Environment
+## Step 4 — Install Common Libraries
 
 ```bash
-python -m venv venv
+pip install pandas numpy matplotlib seaborn plotly scikit-learn jupyter
 ```
 
-### 4. Activate Environment
+*Install additional packages if a particular notebook requires them.*
 
-**Windows:**
+---
 
-```bash
-venv\Scripts\activate
-```
+# 🚀 Getting Started
 
-**Linux / macOS:**
-
-```bash
-source venv/bin/activate
-```
-
-### 5. Install Dependencies
-
-```bash
-pip install -r requirements.txt
-```
-
-### 6. Launch Jupyter Notebook
+## Launch Jupyter Notebook
 
 ```bash
 jupyter notebook
 ```
 
-### 7. Explore Projects
+Alternatively:
 
-**Open the desired notebook and execute its cells.**
+```bash
+jupyter lab
+```
 
----
+## Explore the Projects
 
-# 📊 VISUALIZATION TECHNIQUES
+Open the notebook you want to explore.
 
-| Technique | Application |
-|:---|:---|
-| 📊 Bar Charts | Category comparisons |
-| 📉 Line Charts | Trend analysis |
-| 🔵 Scatter Plots | Variable relationships |
-| 📦 Histograms | Data distributions |
-| 🥧 Pie Charts | Proportional analysis |
-| 🔥 Heatmaps | Correlation analysis |
-| 🌐 Geographical Charts | Regional exploration |
-| 📈 Area Charts | Changes over time |
+| Project | Notebook |
+|---|---|
+| Global Temperature | `QNo 1 Final Term Global Temperature.ipynb` |
+| Healthcare | `QNo 1 Final Term Health Care.ipynb` |
+| Superstore | `QNo 1Final Term Superstore.ipynb` |
+| Emotion Detection | `QNo 2 Final Term. Emotion_Detection.ipynb` |
+| Heart Attack Risk | `QNo 3 Research_Code.ipynb` |
 
----
+## Running a Notebook
 
-# 🎯 KEY LEARNING OUTCOMES
+1. Launch Jupyter Notebook.
+2. Open the required project notebook.
+3. Select the appropriate Python kernel.
+4. Run the cells sequentially.
+5. Review the generated outputs and visualizations.
 
-- Exploratory Data Analysis (EDA).
-- Data Cleaning & Preprocessing.
-- Statistical Data Visualization.
-- Time-Series Analysis.
-- Geographical Data Exploration.
-- Machine Learning Fundamentals.
-- Pattern Identification.
-- Analytical Result Interpretation.
+### Important
+
+Some notebooks may use specific file paths or environments. If a dataset cannot be found, update the path in the notebook to match your local project directory.
 
 ---
 
-# 📜 LICENSE
+# 🧪 Testing and Exploration
 
-No license is currently specified for this repository.
+The following activities are useful when exploring the projects.
 
-Please contact the repository owner regarding permissions before redistributing or reusing its contents.
+| Test Area | Recommended Activity |
+|---|---|
+| Dataset Loading | Verify that CSV files load correctly |
+| Data Quality | Check missing and duplicate values |
+| Data Types | Inspect numerical and categorical columns |
+| Visualization | Run chart-generation cells |
+| Time-Series Analysis | Explore temperature trends |
+| Business Analysis | Compare sales and profit information |
+| Healthcare Analysis | Explore healthcare-related variables |
+| Machine Learning | Run the relevant research notebook |
+| Image Data | Verify training and testing folders |
 
----
-
-# 👨‍💻 ABOUT THE DEVELOPER
-
-<div align="center">
-
-## Shahid Azam
-**MS Computer Science Student**
-**Specialization in Artificial Intelligence**
-
-Institute of Management Sciences, Peshawar, Pakistan
-
-Interested in Artificial Intelligence, Machine Learning, Python Development, Research, and practical technology solutions.
-
-</div>
-
-- 🎓 **Degree / Field:** MS in Computer Science (Specialization in Artificial Intelligence)
-- 🏆 **Achievements:** Designed and executed 30+ machine learning and data visualization projects delivering actionable insights
-- 🎯 **Focus Areas:** Data Visualization, AI/ML, Big Data Mining
-- 📬 **Contact:** shahidazam2020@gmail.com
-- <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="18" height="18" valign="middle" /> WhatsApp: <a href="https://wa.me/+923412772594" target="_blank">Chat on WhatsApp</a>
-
-<div align="center">
-
-### 🔬 Research Interests
-
-
-📊 Data Analysis • 🔬 Research • 🤖 Machine Learning • 🔐 Cybersecurity • 🌐 IoT
-
-`Artificial Intelligence` · `Machine Learning`· `Deep Learning` · `Healthcare AI` · `Predictive Modeling` · `Explainable AI`· `Natural Language Processing`· `Large Language Models`
-<br>
-
-[![GitHub](https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github)](https://github.com/shahidazam2020-oss)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://linkedin.com/in/shahid-azam-mughal-787b58235)
-[![ResearchGate](https://img.shields.io/badge/ResearchGate-Profile-00CCBB?style=for-the-badge&logo=researchgate)](https://www.researchgate.net/profile/Shahid-Azam-5)
-[![ORCID](https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid)](https://orcid.org/0009-0001-6825-8863)
-
-</div>
+*These are recommended exploration checks, not a claim that automated tests are included.*
 
 ---
 
-### 💡 Learn • Explore • Visualize • Innovate
+# 📌 Learning Outcomes
 
-**Transforming Data into Knowledge Through Practical Projects.**
+This repository provides practical exposure to multiple areas of data science.
 
-</div>
+## Data Analysis
+
+- Dataset exploration.
+- Statistical analysis.
+- Data cleaning.
+- Missing value handling.
+- Duplicate detection.
+- Outlier exploration.
+
+## Data Visualization
+
+- Chart selection.
+- Graphical representation.
+- Trend analysis.
+- Geographical visualization.
+- Statistical plots.
+- Visual communication.
+
+## Machine Learning
+
+- Data preprocessing.
+- Feature preparation.
+- Model implementation.
+- Model evaluation.
+- Comparative analysis.
+- Prediction workflows.
+
+## Python Development
+
+- Python programming.
+- Pandas.
+- NumPy.
+- Jupyter Notebook.
+- Data manipulation.
+- Analytical workflows.
 
 ---
-# ⭐ If You Find This Project Useful
 
-If this project helps you understand machine learning for healthcare prediction, consider:
+# ⚠️ Project Scope and Limitations
 
-⭐ **Starring the repository**
+| Area | Current Scope |
+|---|---|
+| Project Organization | Multiple academic and practical projects |
+| Interface | Jupyter Notebooks |
+| Data Input | CSV datasets and image folders |
+| Visualization | Notebook-based visualizations |
+| Machine Learning | Included in selected projects |
+| Deployment | No unified deployed dashboard listed |
+| Automated Testing | No central automated test suite listed |
+| Dependencies | No single repository-wide requirements file listed |
 
-🍴 **Forking the project**
-
-🐛 **Opening an issue**
-
-💡 **Sharing suggestions**
-
-🤝 **Contributing improvements**
+Each notebook should be considered an individual project or experiment rather than a single integrated application.
 
 ---
+
+# 🚀 Future Improvements
+
+The repository can be expanded with additional analytical and visualization capabilities.
+
+## Proposed Development Roadmap
+
+- [ ] 📊 Add a unified data visualization dashboard.
+- [ ] 📈 Add more interactive charts.
+- [ ] 🌍 Improve geographical data visualizations.
+- [ ] 📉 Add advanced time-series analysis.
+- [ ] 🧹 Organize preprocessing workflows.
+- [ ] 🧠 Expand machine learning experiments.
+- [ ] 📊 Add model comparison visualizations.
+- [ ] 🖥️ Develop interactive Streamlit dashboards.
+- [ ] 📁 Organize datasets into separate folders.
+- [ ] 📦 Add a repository-wide requirements.txt.
+- [ ] 🧪 Add automated notebook validation.
+- [ ] 📷 Add screenshots of actual notebook outputs.
+- [ ] 📖 Add detailed documentation for each project.
+
+## Future Architecture
+
+```mermaid
+flowchart TD
+    A["Current Project Collection"]
+    B["Organized Dataset Structure"]
+    C["Reusable Analysis Modules"]
+    D["Interactive Visualization"]
+    E["Machine Learning Experiments"]
+    F["Automated Testing"]
+    G["Documentation and Reports"]
+    H["Integrated Data Science Platform"]
+
+    A --> B --> C
+    C --> D
+    C --> E
+    D --> F
+    E --> F
+    F --> G --> H
+```
+
+*The roadmap describes possible future enhancements, not currently implemented functionality.*
+
+---
+
+# 🤝 Contributions
+
+Suggestions, improvements, and contributions are welcome.
+
+## How to Contribute
+
+1. Fork this repository.
+2. Clone your fork.
+3. Create a new branch.
+4. Make your changes.
+5. Test your notebook or implementation.
+6. Commit your changes.
+7. Submit a Pull Request.
+
+## Git Commands
+
+```bash
+git checkout -b feature/data-visualization-improvement
+
+git add .
+
+git commit -m "Improve data visualization project"
+
+git push origin feature/data-visualization-improvement
+```
+
+---
+
+# 📜 License
+
+No formal open-source license is currently specified in this repository.
+
+If you intend to make the project available for reuse, consider adding an appropriate open-source license.
+
+Until a license is provided, permission to redistribute or modify the project should not be assumed.
+
+---
+
+# 👨‍💻 About the Developer
+
+<h2 align="center">Shahid Azam</h2>
+
+<h3 align="center">Computer Science Researcher | Artificial Intelligence | Python Developer</h3>
+
 <p align="center">
-  <b>🧠 Learn Machine Learning • 💻 Build Models • 📊 Analyze Data • 🚀 Create Projects</b>
+  <img src="https://img.shields.io/badge/Developer-Shahid%20Azam-0072FF?style=for-the-badge&logo=github&logoColor=white">
+  <img src="https://img.shields.io/badge/Field-Computer%20Science-8A2BE2?style=for-the-badge">
 </p>
 
+I am Shahid Azam, a Computer Science researcher interested in Artificial Intelligence, Machine Learning, Deep Learning, Python development, and practical research projects.
+
+My work focuses on exploring computational approaches, developing practical solutions, and applying data-driven techniques to different problems.
+
+## 🎓 Academic Background
+
+- MS Computer Science.
+- Specialization in Artificial Intelligence.
+- Institute of Management Sciences, Peshawar, Pakistan.
+
+## 🔬 Research and Technical Interests
+
+- Artificial Intelligence.
+- Machine Learning.
+- Deep Learning.
+- Data Science.
+- Data Visualization.
+- Python Development.
+- Computer Vision.
+- Natural Language Processing.
+
+---
+
+# 🔗 Connect With Me
+
 <p align="center">
-  Made with ❤️ for learning, experimentation, and continuous improvement.
-</p>
-<p align="center">
- <strong>Made with ❤️ by Shahid Azam</strong>
+  <a href="https://github.com/shahidazam2020-oss">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white">
+  </a>
+  <a href="https://www.linkedin.com/in/shahid-azam-mughal-787b58235">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white">
+  </a>
+  <a href="https://www.researchgate.net/profile/Shahid-Azam-5">
+    <img src="https://img.shields.io/badge/ResearchGate-Research-00CCBB?style=for-the-badge&logo=researchgate&logoColor=white">
+  </a>
+  <a href="https://orcid.org/0009-0001-6825-8863">
+    <img src="https://img.shields.io/badge/ORCID-Profile-A6CE39?style=for-the-badge&logo=orcid&logoColor=white">
+  </a>
+  <a href="https://t.me/shahiduoch">
+    <img src="https://img.shields.io/badge/Telegram-Contact-26A5E4?style=for-the-badge&logo=telegram&logoColor=white">
+  </a>
 </p>
 
 ---
-[⬆ Back to Top](#-data-visualization--machine-learning)
+
+# ⭐ Support This Repository
+
+If you find these projects useful:
+
+- ⭐ Star this repository.
+- 🍴 Fork the project.
+- 💡 Share suggestions.
+- 🤝 Contribute improvements.
+- 🔗 Share with the data science community.
+
+Your support and feedback are appreciated!
+
+---
+
+<p align="center">
+
+### 📊 Explore Data. Discover Patterns. Communicate Insights.
+
+**Python • Data Science • Data Visualization • Machine Learning**
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0072FF,50:243B55,100:141E30&height=130&section=footer" width="100%">
+
+**Developed by Shahid Azam**
+
+**Built with ❤️ using Python**
+
+</p>
