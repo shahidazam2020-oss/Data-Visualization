@@ -86,7 +86,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 **This repository contains a collection of academic assignments and practical projects focused on Data Visualization, Data Analysis, Data Preprocessing, and Machine Learning using Python.**
 
-It demonstrates how different datasets can be explored, processed, analyzed, and transformed into meaningful visual information.
+**It demonstrates how different datasets can be explored, processed, analyzed, and transformed into meaningful visual information.**
 
 The repository covers multiple application areas, including:
 
