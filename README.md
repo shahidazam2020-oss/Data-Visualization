@@ -186,7 +186,7 @@ The objective is to understand temperature patterns, geographical variations, an
 
 ### 🎯 Project Goal
 
-To explore historical climate data and understand how temperature information can be analyzed and presented through visualizations.
+**To explore historical climate data and understand how temperature information can be analyzed and presented through visualizations.**
 
 ---
 
