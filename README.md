@@ -158,7 +158,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 **This project explores historical temperature datasets from different geographical locations.**
 
-The objective is to understand temperature patterns, geographical variations, and historical changes through data analysis and visualization.
+**The objective is to understand temperature patterns, geographical variations, and historical changes through data analysis and visualization.**
 
 ### 📁 Datasets
 
