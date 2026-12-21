@@ -221,7 +221,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ## 🛒 3. Superstore Sales Analysis
 
-The Superstore project explores sales-related information to understand business performance and identify meaningful patterns.
+**The Superstore project explores sales-related information to understand business performance and identify meaningful patterns.**
 
 ### 📁 Dataset
 
