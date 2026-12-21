@@ -320,7 +320,7 @@ The project investigates how machine learning can be applied to healthcare-relat
 
 ### 🎯 Project Goal
 
-To gain practical experience in preparing healthcare-related datasets and investigating machine learning techniques for risk prediction.
+**To gain practical experience in preparing healthcare-related datasets and investigating machine learning techniques for risk prediction.**
 
 ---
 
