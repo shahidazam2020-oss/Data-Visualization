@@ -344,7 +344,7 @@ It involves preparing raw data for analysis, visualization, and machine learning
 
 ### 📄 Documentation
 
-The repository includes:
+**The repository includes:**
 
 `QNo 3 Data preprocessing.docx`
 
