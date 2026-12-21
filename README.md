@@ -114,7 +114,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ## 🎯 Project Vision
 
-To develop practical data science skills by exploring different datasets, identifying patterns, creating meaningful visualizations, and applying analytical and machine learning techniques to real-world problems.
+**To develop practical data science skills by exploring different datasets, identifying patterns, creating meaningful visualizations, and applying analytical and machine learning techniques to real-world problems.**
 
 ---
 
