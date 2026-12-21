@@ -192,7 +192,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ## ❤️ 2. Healthcare Data Analysis
 
-The healthcare project focuses on exploring healthcare-related information and identifying useful patterns through data analysis.
+**The healthcare project focuses on exploring healthcare-related information and identifying useful patterns through data analysis.**
 
 ### 📁 Dataset
 
