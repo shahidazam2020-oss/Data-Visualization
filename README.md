@@ -88,7 +88,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 **It demonstrates how different datasets can be explored, processed, analyzed, and transformed into meaningful visual information.**
 
-The repository covers multiple application areas, including:
+**The repository covers multiple application areas, including:**
 
 - 🌍 Global Temperature Analysis
 - ❤️ Healthcare Data Analysis
