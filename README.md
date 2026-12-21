@@ -97,7 +97,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 - ❤️‍🩹 Heart Attack Risk Prediction
 - 🧹 Data Preprocessing
 
-Each project provides practical experience with datasets, Jupyter Notebooks, analytical techniques, visualization methods, and machine learning workflows.
+**Each project provides practical experience with datasets, Jupyter Notebooks, analytical techniques, visualization methods, and machine learning workflows.**
 
 ## 📌 Repository Information
 
