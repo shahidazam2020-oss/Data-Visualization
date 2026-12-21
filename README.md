@@ -252,7 +252,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ## 😊 4. Emotion Detection
 
-This repository also contains an Emotion Detection project using image-related data.
+**This repository also contains an Emotion Detection project using image-related data.**
 
 The project demonstrates practical work with emotion-related information through a dedicated Jupyter Notebook and the repository's training and testing folders.
 
