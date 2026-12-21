@@ -156,7 +156,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ## 🌍 1. Global Temperature Analysis
 
-This project explores historical temperature datasets from different geographical locations.
+**This project explores historical temperature datasets from different geographical locations.**
 
 The objective is to understand temperature patterns, geographical variations, and historical changes through data analysis and visualization.
 
