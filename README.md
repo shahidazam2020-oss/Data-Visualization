@@ -215,7 +215,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ### 🎯 Project Goal
 
-To gain practical experience in exploring healthcare datasets and presenting analytical findings through visual representations.
+**To gain practical experience in exploring healthcare datasets and presenting analytical findings through visual representations.**
 
 ---
 
