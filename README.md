@@ -246,7 +246,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ### 🎯 Project Goal
 
-To understand business data and use visualizations to communicate sales performance, profitability, and business patterns.
+**To understand business data and use visualizations to communicate sales performance, profitability, and business patterns.**
 
 ---
 
