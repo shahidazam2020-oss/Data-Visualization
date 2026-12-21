@@ -286,7 +286,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 **One of the major machine learning projects in this repository focuses on Heart Attack Risk Prediction.**
 
-The project investigates how machine learning can be applied to healthcare-related data to identify patterns associated with heart attack risk.
+**The project investigates how machine learning can be applied to healthcare-related data to identify patterns associated with heart attack risk.**
 
 ### 📁 Related Files
 
