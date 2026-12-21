@@ -278,7 +278,7 @@ The project demonstrates practical work with emotion-related information through
 
 ### 🎯 Project Goal
 
-To explore emotion-related image data and gain practical experience with image-based machine learning workflows.
+**To explore emotion-related image data and gain practical experience with image-based machine learning workflows.**
 
 ---
 
