@@ -609,7 +609,7 @@ cd Data-Visualization
 pip install pandas numpy matplotlib seaborn plotly scikit-learn jupyter
 ```
 
-*Install additional packages if a particular notebook requires them.*
+**Install additional packages if a particular notebook requires them.**
 
 ---
 
