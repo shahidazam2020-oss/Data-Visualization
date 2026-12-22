@@ -629,7 +629,7 @@ jupyter lab
 
 ## Explore the Projects
 
-Open the notebook you want to explore.
+**Open the notebook you want to explore.**
 
 | Project | Notebook |
 |---|---|
