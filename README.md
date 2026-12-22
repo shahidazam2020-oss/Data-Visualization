@@ -828,7 +828,7 @@ git push origin feature/data-visualization-improvement
 
 **I am Shahid Azam, a Computer Science researcher interested in Artificial Intelligence, Machine Learning, Deep Learning, Python development, and practical research projects.**
 
-My work focuses on exploring computational approaches, developing practical solutions, and applying data-driven techniques to different problems.
+**My work focuses on exploring computational approaches, developing practical solutions, and applying data-driven techniques to different problems.**
 
 ## 🎓 Academic Background
 
