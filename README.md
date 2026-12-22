@@ -881,7 +881,7 @@ git push origin feature/data-visualization-improvement
 - 🤝 Contribute improvements.
 - 🔗 Share with the data science community.
 
-Your support and feedback are appreciated!
+**Your support and feedback are appreciated!**
 
 ---
 
