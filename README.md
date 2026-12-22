@@ -649,7 +649,7 @@ Open the notebook you want to explore.
 
 ### Important
 
-Some notebooks may use specific file paths or environments. If a dataset cannot be found, update the path in the notebook to match your local project directory.
+**Some notebooks may use specific file paths or environments. If a dataset cannot be found, update the path in the notebook to match your local project directory.**
 
 ---
 
