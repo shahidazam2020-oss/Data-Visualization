@@ -422,7 +422,7 @@ flowchart TD
 | 🌍 Geographical Visualizations | Explore location-based information |
 | 📈 Area Charts | Display trends and cumulative patterns |
 
-*These are visualization techniques relevant to the repository's projects; individual notebooks may use different subsets.*
+**These are visualization techniques relevant to the repository's projects; individual notebooks may use different subsets.**
 
 ---
 
