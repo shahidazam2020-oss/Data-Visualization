@@ -779,7 +779,7 @@ flowchart TD
 
 # 🤝 Contributions
 
-Suggestions, improvements, and contributions are welcome.
+**Suggestions, improvements, and contributions are welcome.**
 
 ## How to Contribute
 
