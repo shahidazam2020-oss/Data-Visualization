@@ -826,7 +826,7 @@ git push origin feature/data-visualization-improvement
   <img src="https://img.shields.io/badge/Field-Computer%20Science-8A2BE2?style=for-the-badge">
 </p>
 
-I am Shahid Azam, a Computer Science researcher interested in Artificial Intelligence, Machine Learning, Deep Learning, Python development, and practical research projects.
+**I am Shahid Azam, a Computer Science researcher interested in Artificial Intelligence, Machine Learning, Deep Learning, Python development, and practical research projects.**
 
 My work focuses on exploring computational approaches, developing practical solutions, and applying data-driven techniques to different problems.
 
