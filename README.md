@@ -326,7 +326,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 ## 🧹 6. Data Preprocessing
 
-Data preprocessing is an important component of the projects in this repository.
+**Data preprocessing is an important component of the projects in this repository.**
 
 It involves preparing raw data for analysis, visualization, and machine learning.
 
