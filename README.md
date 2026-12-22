@@ -407,7 +407,7 @@ flowchart TD
 
 # 📈 Visualization Techniques
 
-The repository's data visualization work covers several graphical techniques.
+**The repository's data visualization work covers several graphical techniques.**
 
 | Visualization | Purpose |
 |---|---|
