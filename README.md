@@ -669,7 +669,7 @@ jupyter lab
 | Machine Learning | Run the relevant research notebook |
 | Image Data | Verify training and testing folders |
 
-*These are recommended exploration checks, not a claim that automated tests are included.*
+**These are recommended exploration checks, not a claim that automated tests are included.**
 
 ---
 
