@@ -773,7 +773,7 @@ flowchart TD
     F --> G --> H
 ```
 
-*The roadmap describes possible future enhancements, not currently implemented functionality.*
+**The roadmap describes possible future enhancements, not currently implemented functionality.**
 
 ---
 
