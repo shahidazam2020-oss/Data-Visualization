@@ -728,7 +728,7 @@ jupyter lab
 | Automated Testing | No central automated test suite listed |
 | Dependencies | No single repository-wide requirements file listed |
 
-Each notebook should be considered an individual project or experiment rather than a single integrated application.
+**Each notebook should be considered an individual project or experiment rather than a single integrated application.**
 
 ---
 
