@@ -655,7 +655,7 @@ jupyter lab
 
 # 🧪 Testing and Exploration
 
-The following activities are useful when exploring the projects.
+**The following activities are useful when exploring the projects.**
 
 | Test Area | Recommended Activity |
 |---|---|
