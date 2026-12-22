@@ -734,7 +734,7 @@ jupyter lab
 
 # 🚀 Future Improvements
 
-The repository can be expanded with additional analytical and visualization capabilities.
+**The repository can be expanded with additional analytical and visualization capabilities.**
 
 ## Proposed Development Roadmap
 
