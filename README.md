@@ -572,7 +572,7 @@ Data-Visualization/
 
 ## Requirements
 
-Before starting, ensure you have:
+**Before starting, ensure you have:**
 
 - Python 3 installed.
 - Git installed.
