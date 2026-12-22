@@ -450,7 +450,7 @@ flowchart TD
 | Scikit-learn | Machine learning workflows |
 | Jupyter Notebook | Interactive development and experimentation |
 
-*Libraries are documented as technologies used across the repository's projects; not every notebook necessarily uses every library.*
+**Libraries are documented as technologies used across the repository's projects; not every notebook necessarily uses every library.**
 
 ---
 
