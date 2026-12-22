@@ -873,7 +873,7 @@ git push origin feature/data-visualization-improvement
 
 # ⭐ Support This Repository
 
-If you find these projects useful:
+**If you find these projects useful:**
 
 - ⭐ Star this repository.
 - 🍴 Fork the project.
