@@ -675,7 +675,7 @@ jupyter lab
 
 # 📌 Learning Outcomes
 
-This repository provides practical exposure to multiple areas of data science.
+**This repository provides practical exposure to multiple areas of data science.**
 
 ## Data Analysis
 
