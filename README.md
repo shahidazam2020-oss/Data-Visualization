@@ -526,7 +526,7 @@ flowchart TD
 
 # 📁 Repository Structure
 
-The following structure reflects the files currently listed in the repository.
+**The following structure reflects the files currently listed in the repository.**
 
 ```text
 Data-Visualization/
