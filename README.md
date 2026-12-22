@@ -456,7 +456,7 @@ flowchart TD
 
 # 🔄 Project Workflow
 
-The following diagram illustrates a general workflow connecting the different projects in this repository.
+**The following diagram illustrates a general workflow connecting the different projects in this repository.**
 
 ```mermaid
 flowchart TD
