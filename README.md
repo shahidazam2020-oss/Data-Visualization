@@ -356,7 +356,7 @@ Welcome to the **Data Visualization & Analytics Repository**!
 
 # 📊 Datasets
 
-This repository includes multiple datasets covering different application domains.
+**This repository includes multiple datasets covering different application domains.**
 
 ## Dataset Directory
 
