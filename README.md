@@ -807,7 +807,7 @@ git push origin feature/data-visualization-improvement
 
 # 📜 License
 
-No formal open-source license is currently specified in this repository.
+**No formal open-source license is currently specified in this repository.**
 
 If you intend to make the project available for reuse, consider adding an appropriate open-source license.
 
